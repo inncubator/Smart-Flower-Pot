@@ -1,13 +1,13 @@
 # Smart-Flower-Pot
 
-Du hast einen intelligenten Blumentopf entwickelt, der den Bodenfeuchtezustand überwacht und dir dabei hilft, deine Pflanzen automatisch und zuverlässig zu bewässern. Dieses Projekt kombiniert Hardware, Sensorik und Firmware in einer einfach nachvollziehbaren C/C++-Architektur.
+Wir haben einen intelligenten Blumentopf entwickelt, der den Bodenfeuchtezustand überwacht und dir dabei hilft, deine Pflanzen automatisch und zuverlässig zu bewässern. Dieses Projekt kombiniert Hardware, Sensorik und Firmware in einer einfach nachvollziehbaren C/C++-Architektur.
 
 ## Überblick
 
 Mit dem Smart-Flower-Pot kannst du:
 - die Bodenfeuchtigkeit messen
 - den Wasserbedarf automatisch erkennen
-- eine Pumpe oder ein Ventil steuern
+- eine Pumpe steuern
 - den Status über die Konsole, eine Weboberfläche oder ein Display überwachen
 
 Das Projekt ist ideal für DIY-Projekte, Prototypen und Lernprojekte rund um IoT, Embedded Systems und Automatisierung.
@@ -15,7 +15,6 @@ Das Projekt ist ideal für DIY-Projekte, Prototypen und Lernprojekte rund um IoT
 ## Funktionen
 
 - automatische Bewässerung basierend auf Bodenfeuchtigkeit
-- Messung von Temperatur und Luftfeuchtigkeit (optional)
 - einstellbare Schwellenwerte für die Bewässerung
 - einfache Erweiterbarkeit für zusätzliche Sensoren
 - energieeffiziente Betriebsmodi, falls dein Board sie unterstützt
